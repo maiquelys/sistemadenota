@@ -54,8 +54,8 @@
             this.grpIngreso.Controls.Add(this.label2);
             this.grpIngreso.Controls.Add(this.txtNombre);
             this.grpIngreso.Controls.Add(this.label1);
-            this.grpIngreso.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.grpIngreso.ForeColor = System.Drawing.Color.LimeGreen;
+            this.grpIngreso.Font = new System.Drawing.Font("Segoe UI Black", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.grpIngreso.ForeColor = System.Drawing.Color.ForestGreen;
             this.grpIngreso.Location = new System.Drawing.Point(48, 35);
             this.grpIngreso.Name = "grpIngreso";
             this.grpIngreso.Size = new System.Drawing.Size(401, 129);
@@ -68,8 +68,8 @@
             // 
             this.btnAgregar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnAgregar.BackColor = System.Drawing.Color.ForestGreen;
-            this.btnAgregar.ForeColor = System.Drawing.Color.Black;
-            this.btnAgregar.Location = new System.Drawing.Point(277, 51);
+            this.btnAgregar.ForeColor = System.Drawing.Color.White;
+            this.btnAgregar.Location = new System.Drawing.Point(289, 54);
             this.btnAgregar.Name = "btnAgregar";
             this.btnAgregar.Size = new System.Drawing.Size(97, 32);
             this.btnAgregar.TabIndex = 3;
@@ -82,9 +82,10 @@
             this.txtNota.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtNota.BackColor = System.Drawing.Color.DarkSeaGreen;
-            this.txtNota.Location = new System.Drawing.Point(79, 79);
+            this.txtNota.ForeColor = System.Drawing.Color.White;
+            this.txtNota.Location = new System.Drawing.Point(93, 79);
             this.txtNota.Name = "txtNota";
-            this.txtNota.Size = new System.Drawing.Size(178, 27);
+            this.txtNota.Size = new System.Drawing.Size(178, 30);
             this.txtNota.TabIndex = 1;
             this.txtNota.TextChanged += new System.EventHandler(this.txtNota_TextChanged);
             // 
@@ -96,7 +97,7 @@
             this.label2.ForeColor = System.Drawing.Color.ForestGreen;
             this.label2.Location = new System.Drawing.Point(6, 63);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(45, 20);
+            this.label2.Size = new System.Drawing.Size(57, 23);
             this.label2.TabIndex = 2;
             this.label2.Text = "Nota:";
             this.label2.Click += new System.EventHandler(this.label2_Click);
@@ -106,10 +107,10 @@
             this.txtNombre.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtNombre.BackColor = System.Drawing.Color.DarkSeaGreen;
-            this.txtNombre.ForeColor = System.Drawing.Color.Black;
-            this.txtNombre.Location = new System.Drawing.Point(79, 34);
+            this.txtNombre.ForeColor = System.Drawing.Color.White;
+            this.txtNombre.Location = new System.Drawing.Point(93, 34);
             this.txtNombre.Name = "txtNombre";
-            this.txtNombre.Size = new System.Drawing.Size(178, 27);
+            this.txtNombre.Size = new System.Drawing.Size(178, 30);
             this.txtNombre.TabIndex = 1;
             this.txtNombre.TextChanged += new System.EventHandler(this.txtNombre_TextChanged);
             // 
@@ -121,7 +122,7 @@
             this.label1.ForeColor = System.Drawing.Color.ForestGreen;
             this.label1.Location = new System.Drawing.Point(6, 34);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(67, 20);
+            this.label1.Size = new System.Drawing.Size(84, 23);
             this.label1.TabIndex = 0;
             this.label1.Text = "Nombre:";
             this.label1.Click += new System.EventHandler(this.label1_Click);
@@ -132,8 +133,8 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.grpAcciones.Controls.Add(this.btnEjecutar);
             this.grpAcciones.Controls.Add(this.cboAccion);
-            this.grpAcciones.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.grpAcciones.ForeColor = System.Drawing.Color.LimeGreen;
+            this.grpAcciones.Font = new System.Drawing.Font("Segoe UI Black", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.grpAcciones.ForeColor = System.Drawing.Color.ForestGreen;
             this.grpAcciones.Location = new System.Drawing.Point(48, 229);
             this.grpAcciones.Name = "grpAcciones";
             this.grpAcciones.Size = new System.Drawing.Size(401, 105);
@@ -146,8 +147,8 @@
             // 
             this.btnEjecutar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnEjecutar.BackColor = System.Drawing.Color.ForestGreen;
-            this.btnEjecutar.ForeColor = System.Drawing.Color.Black;
-            this.btnEjecutar.Location = new System.Drawing.Point(277, 44);
+            this.btnEjecutar.ForeColor = System.Drawing.Color.White;
+            this.btnEjecutar.Location = new System.Drawing.Point(289, 45);
             this.btnEjecutar.Name = "btnEjecutar";
             this.btnEjecutar.Size = new System.Drawing.Size(97, 33);
             this.btnEjecutar.TabIndex = 1;
@@ -161,7 +162,7 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.cboAccion.BackColor = System.Drawing.Color.DarkSeaGreen;
             this.cboAccion.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cboAccion.ForeColor = System.Drawing.Color.Black;
+            this.cboAccion.ForeColor = System.Drawing.Color.White;
             this.cboAccion.FormattingEnabled = true;
             this.cboAccion.Items.AddRange(new object[] {
             "Ingresar nota",
@@ -170,7 +171,7 @@
             "Limpiar todo"});
             this.cboAccion.Location = new System.Drawing.Point(21, 47);
             this.cboAccion.Name = "cboAccion";
-            this.cboAccion.Size = new System.Drawing.Size(236, 28);
+            this.cboAccion.Size = new System.Drawing.Size(236, 31);
             this.cboAccion.TabIndex = 0;
             this.cboAccion.SelectedIndexChanged += new System.EventHandler(this.cboAccion_SelectedIndexChanged);
             // 
@@ -180,10 +181,11 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblResultado.AutoSize = true;
             this.lblResultado.BackColor = System.Drawing.Color.ForestGreen;
-            this.lblResultado.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblResultado.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblResultado.ForeColor = System.Drawing.Color.White;
             this.lblResultado.Location = new System.Drawing.Point(44, 360);
             this.lblResultado.Name = "lblResultado";
-            this.lblResultado.Size = new System.Drawing.Size(102, 28);
+            this.lblResultado.Size = new System.Drawing.Size(117, 28);
             this.lblResultado.TabIndex = 2;
             this.lblResultado.Text = "Resultado:";
             this.lblResultado.Click += new System.EventHandler(this.lblResultado_Click);
@@ -194,6 +196,7 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lstNotas.BackColor = System.Drawing.Color.DarkSeaGreen;
             this.lstNotas.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lstNotas.ForeColor = System.Drawing.Color.White;
             this.lstNotas.FormattingEnabled = true;
             this.lstNotas.ItemHeight = 20;
             this.lstNotas.Location = new System.Drawing.Point(39, 401);
@@ -207,7 +210,7 @@
             this.progressBar1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.progressBar1.BackColor = System.Drawing.Color.DarkSeaGreen;
-            this.progressBar1.ForeColor = System.Drawing.Color.Black;
+            this.progressBar1.ForeColor = System.Drawing.Color.DarkSeaGreen;
             this.progressBar1.Location = new System.Drawing.Point(48, 182);
             this.progressBar1.Maximum = 5;
             this.progressBar1.Name = "progressBar1";
@@ -221,10 +224,11 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblEstadisticas.AutoSize = true;
             this.lblEstadisticas.BackColor = System.Drawing.Color.ForestGreen;
-            this.lblEstadisticas.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblEstadisticas.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblEstadisticas.ForeColor = System.Drawing.Color.White;
             this.lblEstadisticas.Location = new System.Drawing.Point(44, 578);
             this.lblEstadisticas.Name = "lblEstadisticas";
-            this.lblEstadisticas.Size = new System.Drawing.Size(111, 28);
+            this.lblEstadisticas.Size = new System.Drawing.Size(126, 28);
             this.lblEstadisticas.TabIndex = 5;
             this.lblEstadisticas.Text = "Estadisticas";
             this.lblEstadisticas.Click += new System.EventHandler(this.lblEstadisticas_Click);

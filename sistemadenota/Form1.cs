@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Drawing;
 using System.Windows.Forms;
+using Microsoft.Data.SqlClient;
 
 namespace sistemadenota
 {
@@ -11,6 +12,7 @@ namespace sistemadenota
         private string[] nombres = new string[5];
         private double[] notas = new double[5];
         private int contador = 0;
+        private string connectionString = "Server=localhost;Database=Clasificador;Integrated Security=True;TrustServerCertificate=True;";
 
         public Form1()
         {
@@ -18,7 +20,29 @@ namespace sistemadenota
             cboAccion.SelectedIndex = 0;
 
         }
+        //conexion de BS
+        private void GuardarEnBD(string estudiante, int nota, string letra, string estado, string beca)
 
+        {
+            using (SqlConnection con = new SqlConnection(connectionString))
+            {
+                con.Open();
+                // insertar registro en tabla
+                string query = "INSERT INTO Notas (Estudiante, Nota, Letra, Estado, Beca) VALUES (@Estudiante, @Nota, @Letra, @Estado, @Beca)";
+                using (SqlCommand cmd = new SqlCommand(query, con))
+                {
+                    // parametros 
+                    cmd.Parameters.AddWithValue("@Estudiante", estudiante);
+                    cmd.Parameters.AddWithValue("@Nota", nota);
+                    cmd.Parameters.AddWithValue("@Letra", letra);
+                    cmd.Parameters.AddWithValue("@Estado", estado);
+                    cmd.Parameters.AddWithValue("@Beca", beca);
+                    cmd.ExecuteNonQuery();
+                }
+            }
+
+        }
+        
         private void btnAgregar_Click(object sender, EventArgs e)
         {
             //if --> (a-f) valida y clasifica nota
@@ -53,10 +77,17 @@ namespace sistemadenota
             notas[contador] = nota;
             contador++;
 
-            //actualiza la bar
+            string letraBD;
+            if (nota >= 90) letraBD = "A - Excelente";
+            else if (nota >= 80) letraBD = "B - Muy Vueno";
+            else if (nota >= 70) letraBD = "C - Bueno";
+            else if (nota >= 60) letraBD = "D - Suficiente";
+            else letraBD = "F - Reprobado";
+
+            //actualiza el bar
             progressBar1.Value = contador;
 
-            //confirm
+            //confirma
             lblResultado.Text = $"✅ {nombre} registrado con nota {nota}.";
             lblResultado.ForeColor = Color.DarkGreen;
 
@@ -87,7 +118,7 @@ namespace sistemadenota
                     // for --> recorre los estudiantes y agrega al ListBox
                     for (int i = 0; i < contador; i++)
                     {
-                        // if --> clasifica la nota en letra
+                        // if --> clasifica la nota en por letra
                         string letra;
                         if (notas[i] >= 90) letra = "A - Excelente";
                         else if (notas[i] >= 80) letra = "B - Muy Bueno";
