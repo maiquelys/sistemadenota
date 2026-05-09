@@ -1,0 +1,243 @@
+﻿namespace sistemadenota
+{
+    partial class Form1
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.grpIngreso = new System.Windows.Forms.GroupBox();
+            this.btnAgregar = new System.Windows.Forms.Button();
+            this.txtNota = new System.Windows.Forms.TextBox();
+            this.label2 = new System.Windows.Forms.Label();
+            this.txtNombre = new System.Windows.Forms.TextBox();
+            this.label1 = new System.Windows.Forms.Label();
+            this.grpAcciones = new System.Windows.Forms.GroupBox();
+            this.btnEjecutar = new System.Windows.Forms.Button();
+            this.cboAccion = new System.Windows.Forms.ComboBox();
+            this.lblResultado = new System.Windows.Forms.Label();
+            this.lstNotas = new System.Windows.Forms.ListBox();
+            this.progressBar1 = new System.Windows.Forms.ProgressBar();
+            this.lblEstadisticas = new System.Windows.Forms.Label();
+            this.grpIngreso.SuspendLayout();
+            this.grpAcciones.SuspendLayout();
+            this.SuspendLayout();
+            // 
+            // grpIngreso
+            // 
+            this.grpIngreso.Controls.Add(this.btnAgregar);
+            this.grpIngreso.Controls.Add(this.txtNota);
+            this.grpIngreso.Controls.Add(this.label2);
+            this.grpIngreso.Controls.Add(this.txtNombre);
+            this.grpIngreso.Controls.Add(this.label1);
+            this.grpIngreso.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.grpIngreso.ForeColor = System.Drawing.Color.LimeGreen;
+            this.grpIngreso.Location = new System.Drawing.Point(48, 35);
+            this.grpIngreso.Name = "grpIngreso";
+            this.grpIngreso.Size = new System.Drawing.Size(401, 129);
+            this.grpIngreso.TabIndex = 0;
+            this.grpIngreso.TabStop = false;
+            this.grpIngreso.Text = "Ingreso de Datos";
+            // 
+            // btnAgregar
+            // 
+            this.btnAgregar.BackColor = System.Drawing.Color.ForestGreen;
+            this.btnAgregar.ForeColor = System.Drawing.Color.Black;
+            this.btnAgregar.Location = new System.Drawing.Point(277, 51);
+            this.btnAgregar.Name = "btnAgregar";
+            this.btnAgregar.Size = new System.Drawing.Size(97, 32);
+            this.btnAgregar.TabIndex = 3;
+            this.btnAgregar.Text = "Agregar";
+            this.btnAgregar.UseVisualStyleBackColor = false;
+            this.btnAgregar.Click += new System.EventHandler(this.btnAgregar_Click);
+            // 
+            // txtNota
+            // 
+            this.txtNota.BackColor = System.Drawing.Color.DarkSeaGreen;
+            this.txtNota.Location = new System.Drawing.Point(79, 79);
+            this.txtNota.Name = "txtNota";
+            this.txtNota.Size = new System.Drawing.Size(178, 27);
+            this.txtNota.TabIndex = 1;
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.ForeColor = System.Drawing.Color.ForestGreen;
+            this.label2.Location = new System.Drawing.Point(6, 63);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(45, 20);
+            this.label2.TabIndex = 2;
+            this.label2.Text = "Nota:";
+            // 
+            // txtNombre
+            // 
+            this.txtNombre.BackColor = System.Drawing.Color.DarkSeaGreen;
+            this.txtNombre.ForeColor = System.Drawing.Color.Black;
+            this.txtNombre.Location = new System.Drawing.Point(79, 34);
+            this.txtNombre.Name = "txtNombre";
+            this.txtNombre.Size = new System.Drawing.Size(178, 27);
+            this.txtNombre.TabIndex = 1;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.ForeColor = System.Drawing.Color.ForestGreen;
+            this.label1.Location = new System.Drawing.Point(6, 34);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(67, 20);
+            this.label1.TabIndex = 0;
+            this.label1.Text = "Nombre:";
+            // 
+            // grpAcciones
+            // 
+            this.grpAcciones.Controls.Add(this.btnEjecutar);
+            this.grpAcciones.Controls.Add(this.cboAccion);
+            this.grpAcciones.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.grpAcciones.ForeColor = System.Drawing.Color.LimeGreen;
+            this.grpAcciones.Location = new System.Drawing.Point(48, 229);
+            this.grpAcciones.Name = "grpAcciones";
+            this.grpAcciones.Size = new System.Drawing.Size(401, 105);
+            this.grpAcciones.TabIndex = 1;
+            this.grpAcciones.TabStop = false;
+            this.grpAcciones.Text = "Acciones";
+            this.grpAcciones.Enter += new System.EventHandler(this.grpAcciones_Enter);
+            // 
+            // btnEjecutar
+            // 
+            this.btnEjecutar.BackColor = System.Drawing.Color.ForestGreen;
+            this.btnEjecutar.ForeColor = System.Drawing.Color.Black;
+            this.btnEjecutar.Location = new System.Drawing.Point(277, 44);
+            this.btnEjecutar.Name = "btnEjecutar";
+            this.btnEjecutar.Size = new System.Drawing.Size(97, 33);
+            this.btnEjecutar.TabIndex = 1;
+            this.btnEjecutar.Text = "Ejecutar";
+            this.btnEjecutar.UseVisualStyleBackColor = false;
+            this.btnEjecutar.Click += new System.EventHandler(this.btnEjecutar_Click);
+            // 
+            // cboAccion
+            // 
+            this.cboAccion.BackColor = System.Drawing.Color.DarkSeaGreen;
+            this.cboAccion.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cboAccion.ForeColor = System.Drawing.Color.Black;
+            this.cboAccion.FormattingEnabled = true;
+            this.cboAccion.Items.AddRange(new object[] {
+            "Ingresar nota",
+            "Ver reporte",
+            "Estadisticas",
+            "Limpiar todo"});
+            this.cboAccion.Location = new System.Drawing.Point(21, 47);
+            this.cboAccion.Name = "cboAccion";
+            this.cboAccion.Size = new System.Drawing.Size(236, 28);
+            this.cboAccion.TabIndex = 0;
+            this.cboAccion.SelectedIndexChanged += new System.EventHandler(this.cboAccion_SelectedIndexChanged);
+            // 
+            // lblResultado
+            // 
+            this.lblResultado.AutoSize = true;
+            this.lblResultado.BackColor = System.Drawing.Color.ForestGreen;
+            this.lblResultado.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblResultado.Location = new System.Drawing.Point(44, 360);
+            this.lblResultado.Name = "lblResultado";
+            this.lblResultado.Size = new System.Drawing.Size(102, 28);
+            this.lblResultado.TabIndex = 2;
+            this.lblResultado.Text = "Resultado:";
+            // 
+            // lstNotas
+            // 
+            this.lstNotas.BackColor = System.Drawing.Color.DarkSeaGreen;
+            this.lstNotas.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lstNotas.FormattingEnabled = true;
+            this.lstNotas.ItemHeight = 20;
+            this.lstNotas.Location = new System.Drawing.Point(39, 401);
+            this.lstNotas.Name = "lstNotas";
+            this.lstNotas.Size = new System.Drawing.Size(410, 164);
+            this.lstNotas.TabIndex = 3;
+            // 
+            // progressBar1
+            // 
+            this.progressBar1.BackColor = System.Drawing.Color.DarkSeaGreen;
+            this.progressBar1.ForeColor = System.Drawing.Color.Black;
+            this.progressBar1.Location = new System.Drawing.Point(48, 182);
+            this.progressBar1.Maximum = 5;
+            this.progressBar1.Name = "progressBar1";
+            this.progressBar1.Size = new System.Drawing.Size(401, 23);
+            this.progressBar1.TabIndex = 4;
+            // 
+            // lblEstadisticas
+            // 
+            this.lblEstadisticas.AutoSize = true;
+            this.lblEstadisticas.BackColor = System.Drawing.Color.ForestGreen;
+            this.lblEstadisticas.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblEstadisticas.Location = new System.Drawing.Point(44, 578);
+            this.lblEstadisticas.Name = "lblEstadisticas";
+            this.lblEstadisticas.Size = new System.Drawing.Size(111, 28);
+            this.lblEstadisticas.TabIndex = 5;
+            this.lblEstadisticas.Text = "Estadisticas";
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.Black;
+            this.ClientSize = new System.Drawing.Size(507, 723);
+            this.Controls.Add(this.lblEstadisticas);
+            this.Controls.Add(this.progressBar1);
+            this.Controls.Add(this.lstNotas);
+            this.Controls.Add(this.lblResultado);
+            this.Controls.Add(this.grpAcciones);
+            this.Controls.Add(this.grpIngreso);
+            this.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.ForeColor = System.Drawing.SystemColors.Desktop;
+            this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.Name = "Form1";
+            this.Text = "sistema de notas UCE";
+            this.WindowState = System.Windows.Forms.FormWindowState.Minimized;
+            this.Load += new System.EventHandler(this.Form1_Load);
+            this.grpIngreso.ResumeLayout(false);
+            this.grpIngreso.PerformLayout();
+            this.grpAcciones.ResumeLayout(false);
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.GroupBox grpIngreso;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.TextBox txtNombre;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.TextBox txtNota;
+        private System.Windows.Forms.Button btnAgregar;
+        private System.Windows.Forms.GroupBox grpAcciones;
+        private System.Windows.Forms.Button btnEjecutar;
+        private System.Windows.Forms.ComboBox cboAccion;
+        private System.Windows.Forms.Label lblResultado;
+        private System.Windows.Forms.ListBox lstNotas;
+        private System.Windows.Forms.ProgressBar progressBar1;
+        private System.Windows.Forms.Label lblEstadisticas;
+    }
+}
+
