@@ -154,6 +154,51 @@ namespace sistemadenota
         {
 
         }
+
+        private void lstNotas_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtNota_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtNombre_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblResultado_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void grpIngreso_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void progressBar1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblEstadisticas_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
 
